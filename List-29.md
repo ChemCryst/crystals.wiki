@@ -8,3 +8,7 @@ List 29 holds atomic properties, such as various atomic radii, atomic weight and
 * [[FAQ: Change colours of atoms]]
 	* Note that structures in existing dsc files will retain their exisitng colours, since the colour is stored in [[List 29]]. To update an old [[List 29]] easily, choose "Edit Formula" from the "X-ray-Data" menu, the just click OK to overwrite the old list. The new one will read in colours from the modified propwin.dat.
 	* Note that structures in existing dsc files will retain their exisitng colours, since the colour is stored in [[List 29]]. To update an old [[List 29]] easily, choose "Edit Formula" from the "X-ray-Data" menu, the just click OK to overwrite the old list. The new one will read in colours from the modified propwin.dat.
+* [[FAQ: How do I solve a structure?]]
+	* \*[[List 1]] - Cell
+\*[[List 6]] - Reflections
+\*[[List 29]] - Asymmetric unit contents
