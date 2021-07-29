@@ -6,4 +6,4 @@ To run CRYSTALS, change to the directory containing the data for the compound an
 To run CRYSTALS with a .dsc other than the default crfilev2.dsc append it to the command, e.g: crystals mystructure.dsc
 
 [[Category GettingStarted]]
-[[Category FAQ]]'
+[[Category FAQ]]
