@@ -10,3 +10,5 @@ will cause CRYSTALS to write out a file called EXPORT.DAT at the end of a run, w
 [[Category FAQ]]
 * [[FAQ: How can I get CRYSTALS to start at the command prompt?]]
 	* [[Category GettingStarted]]
+* [[FAQ: Rearrange the GUI]]
+	* [[Category FAQ]]
