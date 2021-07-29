@@ -8,4 +8,4 @@ Each workshop structure is in its own folder. It should contain the data and a P
 
 The documentation for these may be found in the Crystals Worked Examples manual distributed with CRYSTALS.
 
-[[Category:FAQ]]
+[[Category-FAQ]]
