@@ -16,5 +16,7 @@ will cause CRYSTALS to write out a file called EXPORT.DAT at the end of a run, w
 	* [[Category FAQ]] [[Category Solving structures]]
 * [[FAQ: Rearrange the GUI]]
 	* [[Category FAQ]]
+* [[FAQ: Structure will not solve]]
+	* [[Category FAQ]]
 * [[Home]]
 	* We have a list of [[Category FAQ]] frequently asked question pages and a list of [[Lists]] pages about each of the CRYSTALS list data structures.
