@@ -6,3 +6,5 @@ A collection of links to pages about each CRYSTALS list
 	* [[Lists]]
 * [[List 3]]
 	* [[Lists]]
+* [[Home]]
+	* We have a list of [[Category FAQ]] frequently asked question pages and a list of [[Lists]] pages about each of the CRYSTALS list data structures.

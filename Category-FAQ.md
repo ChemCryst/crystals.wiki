@@ -12,3 +12,5 @@ will cause CRYSTALS to write out a file called EXPORT.DAT at the end of a run, w
 	* [[Category GettingStarted]]
 * [[FAQ: Rearrange the GUI]]
 	* [[Category FAQ]]
+* [[Home]]
+	* We have a list of [[Category FAQ]] frequently asked question pages and a list of [[Lists]] pages about each of the CRYSTALS list data structures.
